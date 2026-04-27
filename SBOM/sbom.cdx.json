@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://snowballstem.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "snowball",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "snowball"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4412eede594aaa49fcad56c331f85b2ee4020702fb4cf89f394b07107bd33159"
+        }
+      ],
+      "purl": "pkg:rpm/snowball@3.0.1-1",
+      "type": "library",
+      "version": "3.0.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "80ac10ce40dc4fcfbfed8d085c457b5613da0e86a73611a3d5527d044a142d60"
+        }
+      ],
+      "name": "snowball-3.0.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/snowballstem/snowball/archive/v3.0.1/snowball-3.0.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "snowball-3.0.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "72a5ed867426ba589f7299058937dbed0c0fd76524d07e4c511e46ac4dcf99b9"
+        }
+      ],
+      "name": "master.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/snowballstem/snowball-data/archive/refs/heads/master.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "master.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ebe693927cf9cd7b6351d155ef120a1f24450adc49128db8c1c1cc5c966028dc"
+        }
+      ],
+      "name": "snowball-sharedlib.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "snowball-sharedlib.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "snowball-sharedlib.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://snowballstem.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "snowball",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "snowball"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4412eede594aaa49fcad56c331f85b2ee4020702fb4cf89f394b07107bd33159"
+        }
+      ],
+      "purl": "pkg:rpm/snowball@3.0.1-1",
+      "type": "library",
+      "version": "3.0.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

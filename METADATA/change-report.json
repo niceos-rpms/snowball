@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "snowball",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.0.1-1",
+        "old": "3.0.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "snowball",
+        "old": "snowball"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.0.1",
+        "old": "3.0.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "master.tar.gz",
+        "snowball-3.0.1.tar.gz",
+        "snowball-sharedlib.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8",
+      "exists_in_core": true,
+      "new_sha256": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8",
+      "old_lock_sha256": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8"
+    },
+    "spec_file": "snowball.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "snowball",
+  "run_id": "20260427T175349Z"
+}

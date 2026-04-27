@@ -1,0 +1,140 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:snowballstem:snowball:*:*:*:*:*:*:*:*",
+      "reason": "github snowballstem/snowball"
+    },
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:snowballstem:snowball-data:*:*:*:*:*:*:*:*",
+      "reason": "github snowballstem/snowball-data"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:snowball:snowball:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "python3-Pygments",
+      "python3-devel",
+      "python3-docutils"
+    ],
+    "Requires": [
+      "libstemmer(x86-64) = 3.0.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/snowball@3.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4412eede594aaa49fcad56c331f85b2ee4020702fb4cf89f394b07107bd33159",
+  "metadata_format": 2,
+  "package_dir": "snowball",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/snowball.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "snowball-3.0.1.tar.gz",
+        "gost12": "e7f3587aace26504c9fe7901b4c2ec995bc528fe6cc3689000922d5a2a7c3776",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "snowball-3.0.1.tar.gz",
+        "remote_url": "https://github.com/snowballstem/snowball/archive/v3.0.1/snowball-3.0.1.tar.gz",
+        "sha256": "80ac10ce40dc4fcfbfed8d085c457b5613da0e86a73611a3d5527d044a142d60",
+        "size": 256065,
+        "token": "https://github.com/snowballstem/snowball/archive/v3.0.1/snowball-3.0.1.tar.gz",
+        "wanted": "snowball-3.0.1.tar.gz"
+      },
+      {
+        "dst_name": "master.tar.gz",
+        "gost12": "93e5070f505c3f77584940de5991594e0516c1f2726adff0c3631777b8205ba0",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "master.tar.gz",
+        "remote_url": "https://github.com/snowballstem/snowball-data/archive/refs/heads/master.tar.gz",
+        "sha256": "72a5ed867426ba589f7299058937dbed0c0fd76524d07e4c511e46ac4dcf99b9",
+        "size": 34197868,
+        "token": "https://github.com/snowballstem/snowball-data/archive/refs/heads/master.tar.gz",
+        "wanted": "master.tar.gz"
+      },
+      {
+        "dst_name": "snowball-sharedlib.patch",
+        "gost12": "b264d8211648d201fd8a9e72aeb4831712c4298ddf818b4c724cd50f00122274",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "snowball-sharedlib.patch",
+        "remote_url": null,
+        "sha256": "ebe693927cf9cd7b6351d155ef120a1f24450adc49128db8c1c1cc5c966028dc",
+        "size": 1576,
+        "token": "snowball-sharedlib.patch",
+        "wanted": "snowball-sharedlib.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 2,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.0.1-1",
+    "gost12": "fcf7459803085a12a16f82d7021011edde914ac868e86c0aea66381475adce59",
+    "license": "BSD-3-Clause",
+    "name_tag": "snowball",
+    "preprocessed_sha256": "7fe0e0fbeac22542015c650bd9b16a727a49bbe06e41518da6c1fe0a81b1cdd1",
+    "release": "1",
+    "sha256": "b623507bae1ec57bddaee6f1fc300c5e4dad92707baca4550326703ee9619cf8",
+    "summary": "Snowball compiler and stemming algorithms",
+    "url": "https://snowballstem.org/",
+    "version": "3.0.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "snowballstem/snowball",
+      "snowballstem/snowball-data"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "snowballstem.org"
+    ]
+  }
+}
